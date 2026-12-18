@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <link rel="icon" href="assets/images/logo-mym.jpeg" type="image/jpeg">
+  <meta name="description" content="MYM: comercialización multimarca de motocicletas, repuestos, accesorios y servicios de mantenimiento.">
+  <title>MYM | Motocicletas, repuestos y servicios</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Ir al contenido</a>
+  <header class="site-header" id="inicio">
+    <div class="container nav-wrap">
+      <a class="brand" href="#inicio" aria-label="MYM - Inicio">
+        <img class="brand-logo" src="assets/images/logo-mym.jpeg" alt="MYM - Cadena de Talleres de Moto, fábrica de elevadores">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#motocicletas">Motocicletas</a>
+        <a href="#repuestos">Repuestos</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#sucursales">Sucursales</a>
+        <a class="nav-cta branch-consult" href="#" data-whatsapp="Hola, quiero recibir información sobre MYM.">WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" role="img" aria-label="Motocicleta en ambiente urbano"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Tu ruta empieza aquí</p>
+        <h1 id="hero-title">Motocicletas, repuestos y servicio para seguir adelante.</h1>
+        <p class="hero-copy">MYM ofrece soluciones integrales para motociclistas, con atención cercana y opciones multimarca disponibles en nuestras sucursales.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#motocicletas">Ver motocicletas</a>
+          <a class="button button-ghost" href="#repuestos">Explorar repuestos</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-links" aria-label="Accesos principales">
+      <div class="container quick-grid">
+        <a href="#motocicletas"><span>01</span><strong>Motocicletas</strong><small>Conoce opciones multimarca</small></a>
+        <a href="#repuestos"><span>02</span><strong>Repuestos y accesorios</strong><small>Encuentra lo que necesitas</small></a>
+        <a href="#servicios"><span>03</span><strong>Servicios</strong><small>Consulta mantenimiento técnico</small></a>
+      </div>
+    </section>
+
+    <section class="section" id="motocicletas">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow dark">Catálogo</p><h2>Motocicletas</h2></div>
+          <p>Consulta modelos, marcas y disponibilidad en la sucursal de tu preferencia.</p>
+        </div>
+        <div class="catalog-grid catalog-grid-motos">
+          <article class="catalog-card ct100-card">
+            <div class="card-image ct100-image"><img src="assets/images/CT 100.png" alt="Bajaj CT 100"></div>
+            <div class="card-body">
+              <p class="card-kicker">Bajaj</p>
+              <h3>CT 100</h3>
+              <p>Motocicleta disponible para consulta de precio, colores y disponibilidad en nuestras sucursales.</p>
+              <a class="text-link branch-consult" href="#" data-whatsapp="Hola, quiero consultar por la motocicleta Bajaj CT 100, precio y disponibilidad.">Consultar disponibilidad <span>→</span></a>
+            </div>
+          </article>
+          <article class="catalog-card unavailable-card">
+            <div class="card-image ct100-image"><img src="assets/images/Boxer.webp" alt="Motocicleta Bajaj Boxer"><span class="availability-badge">No disponible</span></div>
+            <div class="card-body">
+              <p class="card-kicker">Bajaj</p>
+              <h3>Boxer</h3>
+              <p>Este modelo no está disponible actualmente. Consulta próximas incorporaciones con nuestras sucursales.</p>
+              <span class="text-link unavailable-link">Consulta temporalmente pausada</span>
+            </div>
+          </article>
+          <article class="catalog-card unavailable-card">
+            <div class="card-image ct100-image"><img src="assets/images/Rouser.jpeg" alt="Motocicleta Bajaj Rouser"><span class="availability-badge">No disponible</span></div>
+            <div class="card-body">
+              <p class="card-kicker">Bajaj</p>
+              <h3>Rouser</h3>
+              <p>Este modelo no está disponible actualmente. Consulta próximas incorporaciones con nuestras sucursales.</p>
+              <span class="text-link unavailable-link">Consulta temporalmente pausada</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="repuestos">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow dark">Todo para tu moto</p><h2>Repuestos y accesorios</h2></div>
+          <p>La disponibilidad puede variar según la sucursal. Consulta antes de visitar.</p>
+        </div>
+        <div class="category-grid">
+          <article class="category-card"><div class="category-icon">01</div><h3>Repuestos</h3><p>Componentes y partes para motocicletas.</p><a class="text-link branch-consult" href="#" data-whatsapp="Hola, quiero consultar repuestos disponibles en MYM.">Consultar <span>→</span></a></article>
+          <article class="category-card"><div class="category-icon">02</div><h3>Componentes mecánicos</h3><p>Productos para mantenimiento y reparación.</p><a class="text-link branch-consult" href="#" data-whatsapp="Hola, quiero consultar componentes mecánicos disponibles en MYM.">Consultar <span>→</span></a></article>
+          <article class="category-card"><div class="category-icon">03</div><h3>Accesorios</h3><p>Equipamiento y complementos para tu motocicleta.</p><a class="text-link branch-consult" href="#" data-whatsapp="Hola, quiero consultar accesorios disponibles en MYM.">Consultar <span>→</span></a></article>
+          <article class="category-card"><div class="category-icon">04</div><h3>Cascos</h3><p>Opciones de protección para motociclistas.</p><a class="text-link branch-consult" href="#" data-category="cascos" data-whatsapp="Hola, quiero consultar cascos disponibles en MYM.">Consultar <span>→</span></a></article>
+          <article class="category-card"><div class="category-icon">05</div><h3>Maleteros y equipamiento</h3><p>Soluciones de transporte y uso diario.</p><a class="text-link branch-consult" href="#" data-category="maleteros" data-whatsapp="Hola, quiero consultar maleteros y equipamiento disponibles en MYM.">Consultar <span>→</span></a></article>
+          <article class="category-card"><div class="category-icon">06</div><h3>Lubricantes</h3><p>Productos relacionados para el cuidado de la motocicleta.</p><a class="text-link branch-consult" href="#" data-whatsapp="Hola, quiero consultar lubricantes disponibles en MYM.">Consultar <span>→</span></a></article>
+        </div>
+        <article class="boxer-catalog">
+          <div>
+            <p class="card-kicker">Catálogo actualizado</p>
+            <h3>Repuestos originales Boxer</h3>
+            <p>Consulta repuestos Bajaj originales organizados por componentes y códigos de referencia.</p>
+          </div>
+          <div class="boxer-catalog-actions">
+            <a class="button button-primary" href="assets/images/catalogo-repuestos-boxer.pdf" target="_blank" rel="noopener noreferrer">Ver catálogo</a>
+            <a class="text-link" href="assets/images/catalogo-repuestos-boxer.pdf" download="Catalogo-Repuestos-Boxer.pdf">Descargar PDF <span>↓</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="servicios">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow dark">Cuidado y respaldo</p><h2>Servicios técnicos</h2></div>
+          <p>Consulta el mantenimiento o reparación que necesita tu motocicleta en nuestra sucursal más cercana.</p>
+        </div>
+
+        <h3 class="service-group-title">Mantenimientos</h3>
+        <div class="service-grid">
+          <article><span class="service-number">01</span><h3>Mantenimiento básico</h3><p>Atención esencial para mantener tu motocicleta en buenas condiciones.</p></article>
+          <article><span class="service-number">02</span><h3>Mantenimiento intermedio</h3><p>Revisión y mantenimiento con una atención más completa.</p></article>
+          <article><span class="service-number">03</span><h3>Mantenimiento general</h3><p>Servicio integral para una revisión amplia de tu motocicleta.</p></article>
+          <article><span class="service-number">04</span><h3>Mantenimiento avanzado</h3><p>Mantenimiento especializado para componentes y sistemas de la moto.</p></article>
+          <article><span class="service-number">05</span><h3>Mantenimiento plus</h3><p>Servicio completo con atención preventiva y revisión detallada.</p></article>
+        </div>
+
+        <h3 class="service-group-title">Reparaciones y ajustes</h3>
+        <div class="service-grid">
+          <article><span class="service-number">01</span><h3>Reparación de motor: paquete completo</h3><p>Revisión y reparación integral del motor.</p></article>
+          <article><span class="service-number">02</span><h3>Reparación de motor: medio paquete</h3><p>Servicio de reparación parcial para el motor.</p></article>
+          <article><span class="service-number">03</span><h3>Reparación de telescopios</h3><p>Diagnóstico y reparación del sistema delantero.</p></article>
+          <article><span class="service-number">04</span><h3>Tensado y lubricado de cadena</h3><p>Ajuste de tensión y lubricación para un funcionamiento adecuado.</p></article>
+          <article><span class="service-number">05</span><h3>Cambio de kit de transmisión</h3><p>Reemplazo completo del conjunto de transmisión.</p></article>
+        </div>
+        <div class="center-action"><a class="button button-dark branch-consult" href="#" data-whatsapp="Hola, quiero consultar por los mantenimientos y reparaciones disponibles en MYM.">Consultar un servicio</a></div>
+      </div>
+    </section>
+
+    <section class="about" id="nosotros">
+      <div class="about-image" role="img" aria-label="Motocicleta deportiva"></div>
+      <div class="about-content">
+        <p class="eyebrow">Nuestra empresa</p>
+        <h2>Soluciones multimarca para quienes viven sobre dos ruedas.</h2>
+        <p>MYM desarrolla su actividad en la comercialización de motocicletas, repuestos, accesorios y servicios de mantenimiento. Trabajamos con una visión integral para atender las necesidades de los motociclistas en nuestras tres sucursales.</p>
+        <p>Un enfoque práctico, orientación al cliente y atención personalizada son la base de nuestro servicio.</p>
+        <a class="button button-primary whatsapp-link" href="#" data-whatsapp="Hola, quiero conocer más sobre MYM y sus servicios.">Conocer a MYM</a>
+      </div>
+    </section>
+
+    <section class="section" id="sucursales">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow dark">Encuéntranos</p><h2>Nuestras sucursales</h2></div>
+          <p>Consulta ubicación, contacto, horarios y disponibilidad directamente con cada sucursal.</p>
+        </div>
+        <div class="branch-grid">
+          <article class="branch-card">
+            <div class="branch-map"><iframe title="Ubicación exacta de MYM Av. Perú" src="https://maps.google.com/maps?q=-17.3918886,-66.1707775&t=&z=17&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+            <div class="branch-body"><p class="card-kicker">Sucursal</p><h3>MYM - Av. Perú</h3><p>Av. Perú y Virreinato Lima N°315</p><div class="branch-meta"><span>Lunes a viernes: 8:00 a.m. – 6:00 p.m.</span><span>Sábados: 8:00 a.m. – 3:00 p.m.</span><a class="branch-phone" href="tel:+59178673435">Tel.: 78673435</a></div><a class="text-link" href="https://www.google.com/maps/place/MyM+Taller+de+Motos/@-17.3942394,-66.1648252,15.74z/data=!4m6!3m5!1s0x93e375df59cbbf41:0x41c99f2c52d10bac!8m2!3d-17.3918886!4d-66.1707775!16s%2Fg%2F11ryvyck2k?entry=ttu" target="_blank" rel="noopener noreferrer">Ver ubicación en Maps <span>→</span></a></div>
+          </article>
+          <article class="branch-card">
+            <div class="branch-map"><iframe title="Ubicación exacta de MYM Beijing" src="https://maps.google.com/maps?q=-17.3954371,-66.1851915&t=&z=18&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+            <div class="branch-body"><p class="card-kicker">Sucursal</p><h3>MYM - Beijing</h3><p>Av. Beijing y Claudio Ptolomeo N°288</p><div class="branch-meta"><span>Lunes a viernes: 8:00 a.m. – 6:00 p.m.</span><span>Sábados: 8:00 a.m. – 4:00 p.m.</span><a class="branch-phone" href="tel:+59176957217">Tel.: 76957217</a></div><a class="text-link" href="https://www.google.com/maps/place/MyM+taller+de+Motos/@-17.3953011,-66.1852394,20.41z/data=!4m6!3m5!1s0x93e37354d538fcc3:0xe60f8c143e9e1908!8m2!3d-17.3954371!4d-66.1851915!16s%2Fg%2F11wn78lnvb?entry=ttu" target="_blank" rel="noopener noreferrer">Ver ubicación en Maps <span>→</span></a></div>
+          </article>
+          <article class="branch-card">
+            <div class="branch-map"><iframe title="Ubicación exacta de MYM América" src="https://maps.google.com/maps?q=-17.372876,-66.1595385&t=&z=18&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+            <div class="branch-body"><p class="card-kicker">Sucursal</p><h3>MYM - América</h3><p>Av. América, entre Av. Gualberto Villarroel y Calle Tarija</p><div class="branch-meta"><span>Lunes a viernes: 9:00 a.m. – 7:00 p.m.</span><span>Sábados: 9:00 a.m. – 2:00 p.m.</span><a class="branch-phone" href="tel:+59167502436">Tel.: 67502436</a></div><a class="text-link" href="https://www.google.com/maps/place/Bajaj+Store/@-17.3729463,-66.1594479,21z/data=!4m6!3m5!1s0x93e375001361a291:0xd34e9c0bfc37ee96!8m2!3d-17.372876!4d-66.1595385!16s%2Fg%2F11m6vp5ftc?entry=ttu" target="_blank" rel="noopener noreferrer">Ver ubicación en Maps <span>→</span></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="social-band">
+      <div class="container social-inner">
+        <div><p class="eyebrow">Síguenos</p><h2>Conecta con MYM</h2></div>
+        <div class="social-links" aria-label="Redes sociales">
+          <a class="social-link social-facebook" href="#" aria-label="Facebook" data-social="Facebook">f</a>
+          <a class="social-link social-instagram" href="#" aria-label="Instagram" data-social="Instagram">◎</a>
+          <a class="social-link social-tiktok" href="#" aria-label="TikTok" data-social="TikTok">♪</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand"><a class="brand brand-footer" href="#inicio"><img src="assets/images/logo-mym.jpeg" alt="MYM - Motocicletas" class="logo-mym-footer"></a><p>Motocicletas, repuestos, accesorios y servicios multimarca.</p></div>
+      <div><h3>Secciones</h3><a href="#motocicletas">Motocicletas</a><a href="#repuestos">Repuestos</a><a href="#servicios">Servicios</a><a href="#nosotros">Nosotros</a></div>
+      <div><h3>Sucursales</h3><a href="#sucursales">Av. Perú</a><a href="#sucursales">Beijing</a><a href="#sucursales">América</a></div>
+      <div><h3>Contacto</h3><a class="whatsapp-link" href="#" data-whatsapp="Hola, quiero comunicarme con MYM.">WhatsApp</a><p>Datos de contacto por confirmar.</p></div>
+    </div>
+    <div class="container footer-bottom"><p>© <span id="current-year"></span> MYM. Todos los derechos reservados.</p><a href="#inicio">Volver arriba ↑</a></div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+  <div class="branch-modal" id="branch-modal" aria-hidden="true">
+    <div class="branch-modal-backdrop" data-close-modal></div>
+    <div class="branch-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="branch-modal-title">
+      <button class="branch-modal-close" type="button" aria-label="Cerrar" data-close-modal>×</button>
+      <p class="card-kicker">Consulta por WhatsApp</p>
+      <h2 id="branch-modal-title">¿En qué sucursal deseas consultar?</h2>
+      <div class="branch-options">
+        <button type="button" data-whatsapp-number="59178673435" data-branch="Av. Perú"> <span><strong>MYM - Av. Perú</strong><small>Av. Perú y Virreinato Lima N°315</small></span><b>78673435</b></button>
+        <button type="button" data-whatsapp-number="59176957217" data-branch="Beijing"> <span><strong>MYM - Beijing</strong><small>Av. Beijing y Claudio Ptolomeo N°288</small></span><b>76957217</b></button>
+        <button type="button" data-whatsapp-number="59167502436" data-branch="América"> <span><strong>MYM - América</strong><small>Av. América y Gualberto Villarroel / Calle Tarija</small></span><b>67502436</b></button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
